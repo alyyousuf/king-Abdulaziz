@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="144" viewBox="0 0 144 144">
+ <defs>
+  <g id="rosette" stroke="#c49d5b" stroke-width=".85" fill="none" stroke-linejoin="round">
+   <path d="M0-40 12-29 29-29 29-12 40 0 29 12 29 29 12 29 0 40-12 29-29 29-29 12-40 0-29-12-29-29-12-29Z"/>
+   <path d="m0-25 7 8 10 0 0 10 8 7-8 7v10H7l-7 8-7-8h-10V7l-8-7 8-7v-10h10Z"/>
+   <path id="ray" d="M-29-29-7-17 0-40 7-17 29-29M-12-29l-5 12-12 5M-29-29-38-49-58-58-49-38ZM0-40l12-3L0-72l-12 29Z"/>
+   <use xlink:href="#ray" transform="rotate(90)"/><use xlink:href="#ray" transform="rotate(180)"/><use xlink:href="#ray" transform="rotate(270)"/>
+  </g>
+ </defs>
+ <use xlink:href="#rosette" x="72" y="72"/><use xlink:href="#rosette"/><use xlink:href="#rosette" x="144"/><use xlink:href="#rosette" y="144"/><use xlink:href="#rosette" x="144" y="144"/>
+</svg>

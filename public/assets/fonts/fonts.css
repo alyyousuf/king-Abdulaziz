@@ -1,0 +1,49 @@
+/* Local webfonts. Relative URLs keep this stylesheet portable under any basePath. */
+@font-face {
+  font-family: Plex;
+  src: url('./IBMPlexSansArabic400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Plex;
+  src: url('./IBMPlexSansArabic500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Plex;
+  src: url('./IBMPlexSansArabic600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Plex;
+  src: url('./IBMPlexSansArabic700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Amiri;
+  src: url('./Amiri400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Amiri;
+  src: url('./Amiri700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Ruqaa;
+  src: url('./ArefRuqaa700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Naskh;
+  src: url('./NotoNaskhArabic700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
