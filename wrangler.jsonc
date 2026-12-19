@@ -1,0 +1,17 @@
+{
+"$schema": "node_modules/wrangler/config-schema.json",
+"name": "king-abdulaziz",
+"compatibility_date": "2026-12-19",
+"compatibility_flags": ["nodejs_compat"],
+"observability": {
+"enabled": true
+},
+"workers_dev": true,
+"preview_urls": true,
+"services": [
+{
+"binding": "WORKER_SELF_REFERENCE",
+"service": "king-abdulaziz"
+}
+]
+}
