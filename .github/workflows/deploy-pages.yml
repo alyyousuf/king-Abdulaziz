@@ -86,6 +86,8 @@ jobs:
           test -f out/assets/images/arabia.svg
           test -f out/assets/images/motif.svg
           test -f out/images/palace.webp
+          test -f out/images/heritage.webp
+          test -f out/images/mobile.webp
           test -f out/assets/archive/portrait.webp
           test -f out/assets/thumb/520-portrait.webp
           touch out/.nojekyll

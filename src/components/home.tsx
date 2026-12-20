@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useState, type CSSProperties } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, Sparkles } from 'lucide-react';
-import { b, chapters, image, scan } from '@/data/atlas';
+import { b, chapters, image } from '@/data/atlas';
 import { usePortal } from './provider';
 import { Arrow, Eyebrow, SectionTitle } from './ui';
 import { sections } from './navigation';
@@ -72,8 +72,8 @@ function Hero() {
           alt={
             index === 0
               ? t(
-                  'الملك عبدالعزيز أمام خلفية توضيحية للرياض القديمة',
-                  'King Abdulaziz with an illustrated backdrop of old Riyadh',
+                  'رسم توضيحي رمزي للملك عبدالعزيز أمام مبانٍ من الرياض القديمة، وليس صورة تاريخية',
+                  'A symbolic illustration of King Abdulaziz before old Riyadh buildings, not a historical photograph',
                 )
               : ''
           }
@@ -202,7 +202,7 @@ function Journey() {
         <div className="feature-picture">
           <Image
             unoptimized
-            src={step === 3 ? scan('29') : image(chapter.art)}
+            src={step === 3 ? image('29') : image(chapter.art)}
             loading="lazy"
             width={780}
             height={438}
@@ -227,7 +227,7 @@ function Journey() {
 function ArchiveFeature() {
   const { t } = usePortal();
   return (
-    <section className="home-document" style={{ '--paper': `url('${scan('29')}')` } as CSSProperties}>
+    <section className="home-document" style={{ '--paper': `url('${image('29')}')` } as CSSProperties}>
       <div className="wrap">
         <div>
           <Eyebrow>{t('الوثيقة تتحدث', 'Inside the document')}</Eyebrow>
