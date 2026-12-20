@@ -29,6 +29,8 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Resolve the public base path
         shell: bash
@@ -79,11 +81,15 @@ jobs:
           set -e
           test -f out/index.html
           test -f out/404.html
-          test -f out/.nojekyll
           test -f out/event/masmak/index.html
           test -f out/assets/fonts/fonts.css
-          test -f out/assets/images/heritage.webp
+          test -f out/assets/images/arabia.svg
+          test -f out/assets/images/motif.svg
+          test -f out/images/palace.webp
+          test -f out/assets/archive/portrait.webp
+          test -f out/assets/thumb/520-portrait.webp
           touch out/.nojekyll
+          test -f out/.nojekyll
           echo "Static export verified: $(find out -name 'index.html' | wc -l) pages" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload Pages artifact

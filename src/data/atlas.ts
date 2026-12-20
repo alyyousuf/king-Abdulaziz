@@ -3,14 +3,13 @@ import { asset } from '@/lib/assets';
 export type Bilingual = readonly [string, string];
 export type Language = 'ar' | 'en';
 export const b = (ar: string, en: string): Bilingual => [ar, en];
-export const image = (name: string) => asset(`/assets/images/${name}.webp`);
+export const image = (name: string) => asset(`/images/${name}.webp`);
 export const scan = (name: string) => asset(`/assets/archive/${name}.webp`);
 
 // The archival viewer always links to the full copy, not these list thumbnails.
 export function thumbnail(path: string, size: 200 | 520 = 200) {
   const file = path.split('/').pop();
-  if (!file || (size === 520 && (!path.includes('/assets/archive/') || ['3.webp', '37.webp'].includes(file))))
-    return path;
+  if (!file || !path.includes('/assets/archive/') || (size === 520 && ['3.webp', '37.webp'].includes(file))) return path;
   return asset(`/assets/thumb/${size}-${file}`);
 }
 

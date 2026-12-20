@@ -56,7 +56,8 @@ NEXT_PUBLIC_STATIC_EXPORT=true GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/founding
 
 كل الصور والخطوط والأيقونات والأنماط محلية، ولا تُحمّل موارد مرئية من نطاقات خارجية. الروابط الخارجية في البطاقات هي مراجع اقتباس تفتح في تبويب جديد.
 
-- `public/assets/images`: أغلفة ورسوم توضيحية (بعضها مولّد بالذكاء الاصطناعي، وليس شاهدًا تاريخيًا)، وزخرفة `motif.svg`، وخريطة `arabia.svg` المشتقة من Natural Earth.
+- `public/images`: رسوم توضيحية محلية (بعضها مولّد بالذكاء الاصطناعي، وليس شاهدًا تاريخيًا)، ومسح العدد 406 من أم القرى.
+- `public/assets/images`: زخرفة `motif.svg` وخريطة `arabia.svg` المشتقة من Natural Earth.
 - `public/assets/archive`: صور ووثائق أرشيفية مضغوطة للويب، مع نسبها وتراخيصها في بطاقات المكتبة وصفحة المصادر.
 - `public/assets/thumb`: مصغّرات القوائم.
 - `public/assets/fonts`: الخطوط العربية وملف `fonts.css` النسبي وتراخيص OFL.

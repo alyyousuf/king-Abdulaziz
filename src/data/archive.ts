@@ -49,6 +49,10 @@ function record(
     picture: scan(file),
     events,
     original: true,
+    rights: b(
+      'ويكيميديا كومنز · صفحة الملف المرتبطة توضح حالة الملكية العامة والترخيص.',
+      'Wikimedia Commons · the linked file page documents its public-domain status and license.',
+    ),
     ...extra,
   };
 }
@@ -77,6 +81,7 @@ export const archive: Material[] = [
         'Dependencies: an administrative term in the earlier name of the state for territories under its authority.',
       ),
       reference: sources.order,
+      picture: image('29'),
     },
   ),
   record(
@@ -95,6 +100,12 @@ export const archive: Material[] = [
       'Saudi National Museum, as catalogued on Wikimedia Commons',
     ),
     ['birth', 'national-day', 'death'],
+    {
+      rights: b(
+        'ويكيميديا كومنز · مصنّفة ملكاً عاماً في السعودية (PD-Saudi Arabia). حُوّلت إلى WebP للعرض.',
+        'Wikimedia Commons · public domain in Saudi Arabia (PD-Saudi Arabia). Converted to WebP for display.',
+      ),
+    },
   ),
   record(
     'quincy',
@@ -335,15 +346,64 @@ export const archive: Material[] = [
     'aramco',
     'photo',
     '1947',
-    b('الملك في عدسة جون تارفن', 'The King by John C. Tarvin'),
+    b('الملك عبدالعزيز في صالة استقبال أرامكو', 'King Abdulaziz in the Aramco reception room'),
     b(
-      'صورة شخصية للملك عبدالعزيز من محفوظات أرامكو. يتيح اختلاف زاوية التصوير مقارنتها بالصور الرسمية.',
-      'A portrait of King Abdulaziz from the Aramco archive. Its angle offers a comparison with formal portraits.',
+      'صورة للملك عبدالعزيز في صالة الاستقبال بشركة أرامكو في الظهران عام 1947م. تصف صفحة الملف الصورة بأنها للملك في عام 1947م.',
+      'A photograph of King Abdulaziz in Aramco’s Dhahran reception room in 1947. The file page describes it as a 1947 photograph of the King.',
     ),
-    '61',
-    'His Majesty King Abdul Aziz ibn Saud, founder of the modern Kingdom of Saudi Arabia.jpg',
-    b('جون تارفن · أرامكو السعودية', 'John C. Tarvin · Saudi Aramco'),
+    'aramco-reception',
+    'الملك عبدالعزيز في صالة الاستقبال بشركة أرامكو عام 1947.jpg',
+    b('مصور غير معروف · ويكيميديا كومنز', 'Unknown photographer · Wikimedia Commons'),
     ['oil', 'export', 'darah'],
+    {
+      original: false,
+      rights: b(
+        'ويكيميديا كومنز · مصنّفة ملكاً عاماً في السعودية (PD-Saudi Arabia). حُوّلت إلى WebP للعرض.',
+        'Wikimedia Commons · public domain in Saudi Arabia (PD-Saudi Arabia). Converted to WebP for display.',
+      ),
+    },
+  ),
+  record(
+    'murabba-palace',
+    'photo',
+    b('غير مؤرخة', 'Undated'),
+    b('الملك عبدالعزيز في قصر المربع', 'King Abdulaziz at Al Murabba Palace'),
+    b(
+      'تصف صفحة الملف في ويكيميديا كومنز المكان بأنه قصر المربع، مع أن اسم الملف يذكر جدة؛ لذلك لا ننسب الصورة إلى جدة.',
+      'The Wikimedia Commons file description identifies the location as Al Murabba Palace, although the filename mentions Jeddah; the image is not attributed to Jeddah here.',
+    ),
+    'murabba-palace',
+    'الملك عبدالعزيز في قصره بمدينة جدة.jpg',
+    b('مصور غير معروف · ويكيميديا كومنز', 'Unknown photographer · Wikimedia Commons'),
+    [],
+    {
+      original: false,
+      rights: b(
+        'ويكيميديا كومنز · مصنّفة ملكاً عاماً في السعودية (PD-Saudi Arabia). حُوّلت إلى WebP للعرض.',
+        'Wikimedia Commons · public domain in Saudi Arabia (PD-Saudi Arabia). Converted to WebP for display.',
+      ),
+    },
+  ),
+  record(
+    'faisal-iraq',
+    'photo',
+    b('العشرينيات من القرن العشرين', '1920s'),
+    b('الملك عبدالعزيز والملك فيصل الأول', 'King Abdulaziz and King Faisal I'),
+    b(
+      'صورة للملك عبدالعزيز والملك فيصل الأول. يصف سجل الملف الصورة بأنها من منتصف العشرينيات، بينما يذكر التعليق المنظّم عام 1932م؛ لذا فالتاريخ الدقيق غير محسوم.',
+      'A photograph of King Abdulaziz with King Faisal I. The file description says the mid-1920s, while its structured caption says 1932; the exact date is uncertain.',
+    ),
+    'faisal-iraq',
+    'King Faisal I of Syria with King Abdul-Aziz of Saudi Arabia in the mid-1920s.jpg',
+    b('مصور غير معروف · متحف تاريخ سوريا على الإنترنت عبر كومنز', 'Unknown photographer · Online Museum of Syrian History via Commons'),
+    ['diplomacy'],
+    {
+      original: false,
+      rights: b(
+        'ويكيميديا كومنز · ملك عام في سوريا (PD-Syria)، والمؤلف غير معروف. حُوّلت إلى WebP للعرض.',
+        'Wikimedia Commons · public domain in Syria (PD-Syria); author unknown. Converted to WebP for display.',
+      ),
+    },
   ),
   record(
     'education-letter',

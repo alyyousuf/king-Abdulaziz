@@ -144,7 +144,7 @@ export function Figure({ event }: { event: Milestone }) {
             {txt(item.title)} · {txt(item.date)}
           </Link>
         ) : (
-          t('صورة توضيحية مولّدة بالذكاء الاصطناعي', 'AI-generated illustration')
+          t('رسم توضيحي، وليس صورة تاريخية', 'Illustration, not a historical photograph')
         )}
       </figcaption>
     </figure>
