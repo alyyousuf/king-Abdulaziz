@@ -47,3 +47,27 @@
   font-weight: 700;
   font-display: swap;
 }
+@font-face {
+  font-family: Cairo;
+  src: url('./Cairo400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cairo;
+  src: url('./Cairo500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cairo;
+  src: url('./Cairo600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cairo;
+  src: url('./Cairo700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
